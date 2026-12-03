@@ -133,7 +133,7 @@ h2{font-size:clamp(32px,4.6vw,52px);line-height:1.06;font-weight:900;letter-spac
 /* ---------- Faixa de matérias ---------- */
 .faixa-area{position:relative;z-index:3;overflow:hidden;margin:-34px 0;padding:24px 0}
 .faixa{overflow:hidden;background:var(--cor2);color:var(--cor1);padding:16px 0;transform:rotate(-1.2deg);margin:0 -20px;box-shadow:0 10px 30px -10px rgba(0,0,0,.5)}
-.faixa-trilho{display:flex;width:max-content;animation:correr 40s linear infinite}
+.faixa-trilho{display:flex;width:max-content;animation:correr 110s linear infinite}
 .faixa-lista{display:flex;flex:none}
 .faixa-lista li{display:flex;align-items:center;gap:28px;padding-right:28px;font-weight:900;font-size:clamp(17px,2vw,22px);letter-spacing:-.3px;white-space:nowrap}
 .faixa-lista li::after{content:"✦";font-size:.75em;color:rgba(19,31,36,.55)}
