@@ -4,16 +4,17 @@ Página institucional do **ExplAIner** para o **Circuito Mineiro de Inovação (
 
 A plataforma em si está em [Alvaro3105/Explainer](https://github.com/Alvaro3105/Explainer). Esta landing **não altera** a plataforma: é um site estático (HTML, CSS e JavaScript, sem dependências e sem build) que reaproveita a identidade visual da área do estudante.
 
-## Antes do evento: o que precisa ser preenchido
+## Configuração
 
 | O quê | Onde | Situação |
 |---|---|---|
-| Endereço da plataforma | `js/config.js` → `plataformaUrl` | **Pendente.** Sem ele, os botões aparecem desativados com o selo "em breve". |
-| Instagram oficial | `js/config.js` → `instagramUrl` e `instagramUsuario` | **Pendente.** Sem ele, os links do Instagram ficam ocultos. |
-| QR Code | `js/config.js` → `qrCodeImagem` e `landingUrlVisivel` | **Pendente.** Gere depois de publicar a landing (veja abaixo). |
-| Prévia no WhatsApp/Instagram | `index.html` → tags marcadas com `CONFIGURAR` | **Pendente.** `og:image` e `twitter:image` precisam do endereço absoluto; descomente `og:url`. |
+| Endereço da plataforma | `js/config.js` → `plataformaUrl` | Preenchido: `https://explainerprojeto.pythonanywhere.com` |
+| Endereço da landing | `js/config.js` → `landingUrlVisivel` | Preenchido: `alvaro3105.github.io/ExplainerCMI` |
+| Prévia no WhatsApp/Instagram | `index.html` → `og:url`, `og:image` e `twitter:image` | Preenchido com o endereço do GitHub Pages. |
+| Instagram oficial | `js/config.js` → `instagramUrl` e `instagramUsuario` | Opcional. Vazio, os links do Instagram ficam ocultos. |
+| QR Code | `js/config.js` → `qrCodeImagem` | Opcional. Vazio, o bloco de QR não aparece (veja abaixo como gerar). |
 
-Nenhum desses endereços foi inventado. Tudo fica em um só arquivo (`js/config.js`), exceto as tags de compartilhamento, que precisam estar no HTML porque os aplicativos de mensagem não executam JavaScript.
+Tudo fica em um só arquivo (`js/config.js`), exceto as tags de compartilhamento, que precisam estar no HTML porque os aplicativos de mensagem não executam JavaScript.
 
 ## Estrutura
 

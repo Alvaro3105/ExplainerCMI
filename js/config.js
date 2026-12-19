@@ -5,16 +5,14 @@
  *  - os botões que levam à plataforma aparecem desativados, com o aviso "Link em breve";
  *  - os links do Instagram ficam ocultos;
  *  - o bloco de QR Code não aparece.
- * Nenhum endereço foi inventado: preencha com os valores reais antes do evento.
  *
- * Também atualize, no <head> do index.html, as tags marcadas com "CONFIGURAR"
- * (og:url, og:image e twitter:image precisam de endereço absoluto para a prévia
- * funcionar no WhatsApp e no Instagram, já que esses serviços não executam JavaScript).
+ * Se o endereço da landing mudar, atualize também og:url, og:image e twitter:image
+ * no <head> do index.html (a prévia no WhatsApp e no Instagram não executa JavaScript).
  */
 window.EXPLAINER_CONFIG = {
   // Endereço da plataforma (área do estudante). Ex.: "https://SEU-ENDERECO" ou "/" se a
   // landing for servida pelo próprio Flask do ExplAIner (veja o README).
-  plataformaUrl: "",
+  plataformaUrl: "https://explainerprojeto.pythonanywhere.com",
 
   // Perfil oficial no Instagram. Ex.: "https://www.instagram.com/SEU_PERFIL/"
   instagramUrl: "",
@@ -27,5 +25,5 @@ window.EXPLAINER_CONFIG = {
   qrCodeImagem: "",
 
   // Endereço público desta landing, mostrado embaixo do QR Code. Ex.: "explainer.exemplo.com"
-  landingUrlVisivel: ""
+  landingUrlVisivel: "alvaro3105.github.io/ExplainerCMI"
 };
